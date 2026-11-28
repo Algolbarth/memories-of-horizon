@@ -116,6 +116,7 @@ export * from './geant';
 export * from './general';
 export * from './geomancien';
 export * from './gobelin';
+export * from './gobelin-fou';
 export * from './gorille';
 export * from './gorille-dos-argente';
 export * from './gorille-enrage';

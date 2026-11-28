@@ -129,7 +129,16 @@ export class Creature extends Unit {
             }
         }
 
-        this.remove();
+        if (this.second_life == false) {
+            this.remove();
+
+            if (this.system.view.card == this) {
+                this.system.view.reset();
+            }
+        }
+        else {
+            this.second_life = false;
+        }
     };
 
     otherMill = (card: Card) => {
